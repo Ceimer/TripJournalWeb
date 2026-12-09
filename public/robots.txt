@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# TODO: agregar la línea Sitemap cuando se defina la URL final del sitio.
