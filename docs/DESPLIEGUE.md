@@ -65,16 +65,18 @@ npm run preview
 - `http://localhost:4173/TripJournalWeb/`
 - `http://localhost:4173/TripJournalWeb/terminos`
 - `http://localhost:4173/TripJournalWeb/privacidad`
+- `http://localhost:4173/TripJournalWeb/eliminar-cuenta`
 - recargar (F5) en cada una de ellas
 
 ## Verificación post-deploy
 
 - [ ] La portada carga con estilos y tipografías.
-- [ ] `/terminos` y `/privacidad` cargan entrando directo.
+- [ ] `/terminos`, `/privacidad` y `/eliminar-cuenta` cargan entrando directo.
 - [ ] Recargar en esas rutas no rompe.
 - [ ] El índice del documento scrollea a las secciones.
 - [ ] El favicon aparece en la pestaña.
 - [ ] El enlace `mailto:` del pie abre el cliente de correo.
+- [ ] El botón de `/eliminar-cuenta` abre el formulario configurado.
 - [ ] Se ve bien en el celular.
 
 ## Dominio propio (opcional, a futuro)

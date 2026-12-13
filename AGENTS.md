@@ -32,7 +32,7 @@ npm run preview # probar el build localmente
 ```
 
 No hay test runner configurado. La verificación mínima es: `npm run build` sin errores,
-navegación manual por las 3 rutas y revisión responsive.
+navegación manual por las 4 rutas y revisión responsive.
 
 ## Arquitectura: monolito modular
 
@@ -134,7 +134,7 @@ Detalle completo en `docs/ARQUITECTURA.md`.
 ## Checklist antes de cerrar una tarea
 
 - [ ] `npm run build` termina sin errores ni warnings nuevos.
-- [ ] `/`, `/terminos`, `/privacidad` renderizan sin errores de consola.
+- [ ] `/`, `/terminos`, `/privacidad`, `/eliminar-cuenta` renderizan sin errores de consola.
 - [ ] El índice del documento navega a las anclas correctas.
 - [ ] Se ve bien en mobile (375 px) y desktop.
 - [ ] El texto legal no cambió de sentido.

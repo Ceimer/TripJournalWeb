@@ -50,11 +50,13 @@ src/
 │  ├─ HomePage.jsx         # landing con accesos a documentos
 │  ├─ TermsPage.jsx        # /terminos  → <LegalDocument doc={terms}/>
 │  ├─ PrivacyPage.jsx      # /privacidad → <LegalDocument doc={privacy}/>
+│  ├─ DeleteAccountPage.jsx # /eliminar-cuenta → solicitud de baja de cuenta
 │  └─ NotFoundPage.jsx     # catch-all y errorElement
 ├─ components/
 │  ├─ LegalDocument.jsx    # encabezado + TOC + artículo + contacto
 │  ├─ LegalSection.jsx     # sección + render de bloques
 │  ├─ TableOfContents.jsx  # índice desktop (scroll-spy) y mobile (<details>)
+│  ├─ ScrollManager.jsx    # restaura scroll y resuelve anclas entre rutas
 │  ├─ SiteHeader.jsx
 │  ├─ SiteFooter.jsx
 │  └─ ui/

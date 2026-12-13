@@ -66,6 +66,7 @@ Detalle de las reglas de dependencia y el modelo de contenido en
 | `/` | Portada con accesos a los documentos |
 | `/terminos` | Términos y Condiciones |
 | `/privacidad` | Política de Privacidad |
+| `/eliminar-cuenta` | Solicitud de eliminación de cuenta |
 | `*` | Página 404 |
 
 En GitHub Pages la base es `/TripJournalWeb/`, por lo que las URLs finales quedan como
@@ -90,8 +91,9 @@ inicial del repositorio está explicada en [`docs/DESPLIEGUE.md`](docs/DESPLIEGU
 - [x] Deploy automático a GitHub Pages
 - [x] Integrar el texto definitivo de Términos y Condiciones
 - [x] Integrar el texto definitivo de la Política de Privacidad
-- [ ] Confirmar correo de contacto y datos del responsable
-- [ ] Página de eliminación de cuenta (la exige Google Play; pendiente de decisión)
+- [x] Página de eliminación de cuenta en `/eliminar-cuenta` (requisito de Google Play)
+- [ ] Pegar la URL del formulario de Google en `site.accountDeletionFormUrl`
+- [ ] Confirmar datos del responsable legal (`site.legalEntity`)
 
 ## Documentación
 

@@ -85,8 +85,9 @@ Editar únicamente `src/content/site.js`:
 | Campo | Uso | Estado |
 |---|---|---|
 | `appName` | Títulos, header, footer | `Trip Journal Panamá` |
-| `contactEmail` | Contacto en documentos y footer | **Pendiente de confirmar** |
+| `contactEmail` | Contacto en documentos y footer | `tripjournalpanama@gmail.com` |
 | `legalEntity` | Responsable del tratamiento | **Por definir** |
+| `accountDeletionFormUrl` | Formulario de baja de cuenta | **Pendiente de pegar la URL** |
 | `termsVersion` | Versión visible del documento | `2026-05` |
 | `effectiveDate` | Fecha de vigencia | `2026-05-01` |
 | `legalStatus` | `draft` o `published` | `published` |
@@ -94,8 +95,12 @@ Editar únicamente `src/content/site.js`:
 | `usesAnalytics` | Declaración de cookies/analítica | `false` |
 | `photoStorage` | Dónde viven las fotos de retos | `local` |
 
-> **Correo:** el valor cargado es `tripjouranlpanama@gmail.com`, con una nota de posible
-> error tipográfico (`jouranl`). Confirmar antes de publicar.
+> **Correo:** corregido el error tipográfico anterior (`jouranl` → `journal`). El contacto
+> público es `tripjournalpanama@gmail.com`.
+>
+> **Formulario de baja:** pegar la URL pública del formulario de Google en
+> `accountDeletionFormUrl`. Mientras esté vacía, `/eliminar-cuenta` ofrece enviar la solicitud
+> por correo, así el proceso nunca queda bloqueado.
 
 ## Versionado con la app
 
@@ -150,7 +155,9 @@ Cuando el sitio esté publicado:
 |---|---|
 | Política de privacidad (Play Store / App Store) | `https://<usuario>.github.io/TripJournalWeb/privacidad` |
 | Términos y Condiciones | `https://<usuario>.github.io/TripJournalWeb/terminos` |
-| Eliminación de cuenta (requerido por Google Play) | **No implementado** — crear `/eliminar-cuenta` cuando se publique en Play Store |
+| Eliminación de cuenta (requerido por Google Play) | `https://<usuario>.github.io/TripJournalWeb/eliminar-cuenta` |
 
-Google Play exige una URL de eliminación de cuenta además de la de privacidad. Está
-documentado como pendiente en el `README.md`.
+La página `/eliminar-cuenta` explica el proceso y deriva a un formulario de Google. La URL del
+formulario se configura en `src/content/site.js` (`accountDeletionFormUrl`). Si queda vacía, la
+página ofrece enviar la solicitud por correo a `site.contactEmail`, así el trámite nunca queda
+sin salida.
