@@ -3,15 +3,16 @@
 ## Estado
 
 Los documentos están integrados desde el archivo original entregado por el equipo
-(`Política de Privacidad Pública.docx`, última actualización: mayo 2026).
+(`Documento Maestro Trip Journal.docx`, Versión 1.0, mayo 2026).
 
 | Documento | Archivo | Estado |
 |---|---|---|
-| Términos y Condiciones | `src/content/legal/terms.js` | Integrado (7 secciones) |
-| Política de Privacidad | `src/content/legal/privacy.js` | Integrado (9 secciones) |
+| Términos y Condiciones | `src/content/legal/terms.js` | Integrado (13 secciones, incluye contenido de usuarios y eliminación de cuentas) |
+| Política de Privacidad | `src/content/legal/privacy.js` | Integrado (10 secciones) |
 
-El resumen de onboarding del documento original ("Popup de Aceptación") es copy de la app,
-no documento legal público, así que **no se publica en el sitio**.
+Del documento maestro **no se publican** el documento interno de manejo de incidentes, las
+recomendaciones técnicas ni las notas de preparación para lanzamiento. El resumen de
+onboarding ("Popup de Aceptación") es copy de la app, no documento legal público.
 
 ## Cómo entregar los documentos
 
