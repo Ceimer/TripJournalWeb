@@ -183,7 +183,7 @@ export default function HomePage() {
 
               <Link
                 to={`/${doc.slug}`}
-                className="mt-6 inline-flex items-center gap-2 font-ui text-[11px] font-bold uppercase tracking-[0.2em] text-heading transition-colors group-hover:text-ink"
+                className="mt-4 inline-flex min-h-10 items-center gap-2 font-ui text-[11px] font-bold uppercase tracking-[0.2em] text-heading transition-colors group-hover:text-ink"
               >
                 Abrir documento
                 <span

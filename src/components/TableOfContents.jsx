@@ -30,7 +30,7 @@ function useActiveSection(sections) {
 
 function sectionLinkClassName(isActive) {
   return [
-    'flex items-baseline gap-2.5 border-l-2 py-2 pl-3 pr-2 font-ui text-[11px] uppercase leading-snug tracking-wider transition-colors',
+    'flex items-baseline gap-2.5 border-l-2 py-2.5 pl-3 pr-2 font-ui text-[11px] uppercase leading-snug tracking-wider transition-colors',
     isActive
       ? 'border-primary bg-surface text-ink'
       : 'border-transparent text-ink-soft hover:border-line-strong hover:text-ink',
@@ -59,11 +59,11 @@ export default function TableOfContents({ sections }) {
 
   return (
     <>
-      <details className="clip-corner mb-8 border border-line bg-surface px-4 py-3 lg:hidden print:hidden">
-        <summary className="cursor-pointer font-ui text-[11px] font-bold uppercase tracking-[0.2em] text-heading">
+      <details className="clip-corner mb-8 border border-line bg-surface px-4 pb-3 lg:hidden print:hidden">
+        <summary className="cursor-pointer py-3 font-ui text-[11px] font-bold uppercase tracking-[0.2em] text-heading">
           Índice del documento
         </summary>
-        <ul className="mt-3 border-l border-line">
+        <ul className="mt-1 border-l border-line">
           <SectionLinks sections={sections} activeId={activeId} />
         </ul>
       </details>

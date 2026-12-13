@@ -64,8 +64,11 @@ export default function LegalDocument({ doc }) {
                 ¿Tenés dudas sobre este documento?
               </p>
               <p className="!mb-0 text-sm">
-                Escribinos a <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a> y te
-                respondemos a la brevedad.
+                Escribinos a{' '}
+                <a className="inline-block break-all py-1" href={`mailto:${site.contactEmail}`}>
+                  {site.contactEmail}
+                </a>{' '}
+                y te respondemos a la brevedad.
               </p>
             </footer>
           </article>

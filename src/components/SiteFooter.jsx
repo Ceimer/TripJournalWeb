@@ -50,17 +50,26 @@ export default function SiteFooter() {
             <p className="mb-3 font-bold text-accent">Documentos</p>
             <ul className="space-y-2">
               <li>
-                <Link className="text-on-dark/80 transition-colors hover:text-on-dark" to="/terminos">
+                <Link
+                  className="inline-flex min-h-9 items-center text-on-dark/80 transition-colors hover:text-on-dark"
+                  to="/terminos"
+                >
                   Términos y Condiciones
                 </Link>
               </li>
               <li>
-                <Link className="text-on-dark/80 transition-colors hover:text-on-dark" to="/privacidad">
+                <Link
+                  className="inline-flex min-h-9 items-center text-on-dark/80 transition-colors hover:text-on-dark"
+                  to="/privacidad"
+                >
                   Política de Privacidad
                 </Link>
               </li>
               <li>
-                <Link className="text-on-dark/80 transition-colors hover:text-on-dark" to="/">
+                <Link
+                  className="inline-flex min-h-9 items-center text-on-dark/80 transition-colors hover:text-on-dark"
+                  to="/"
+                >
                   Inicio
                 </Link>
               </li>
@@ -70,7 +79,7 @@ export default function SiteFooter() {
           <div className="font-ui text-[11px] uppercase tracking-wider">
             <p className="mb-3 font-bold text-accent">Contacto</p>
             <a
-              className="break-all text-on-dark/80 normal-case tracking-normal transition-colors hover:text-on-dark"
+              className="inline-block break-all py-2 text-on-dark/80 normal-case tracking-normal transition-colors hover:text-on-dark"
               href={`mailto:${site.contactEmail}`}
             >
               {site.contactEmail}

@@ -32,7 +32,13 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 6rem;
+    scroll-padding-top: 7rem;
+  }
+
+  @media (min-width: 40rem) {
+    html {
+      scroll-padding-top: 6rem;
+    }
   }
 
   body {
@@ -63,6 +69,13 @@
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
+    }
+  }
+
+  /* En móvil `fixed` provoca repintados costosos al scrollear. */
+  @media (max-width: 40rem) {
+    body {
+      background-attachment: scroll;
     }
   }
 }
