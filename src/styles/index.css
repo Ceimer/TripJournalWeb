@@ -32,12 +32,19 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 7rem;
+    scroll-padding-top: 10.5rem;
   }
 
-  @media (min-width: 40rem) {
+  /* El header móvil ocupa dos filas (marca + navegación 2x2). */
+  @media (min-width: 48rem) {
     html {
-      scroll-padding-top: 6rem;
+      scroll-padding-top: 7rem;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    html {
+      scroll-padding-top: 5.5rem;
     }
   }
 

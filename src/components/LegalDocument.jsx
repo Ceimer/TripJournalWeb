@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import Badge from './ui/Badge.jsx'
 import Container from './ui/Container.jsx'
 import LegalBlocks from './LegalBlocks.jsx'
@@ -69,6 +70,16 @@ export default function LegalDocument({ doc }) {
                   {site.contactEmail}
                 </a>{' '}
                 y te respondemos a la brevedad.
+              </p>
+              <p className="!mb-0 mt-2 text-sm">
+                ¿Querés eliminar tu cuenta?{' '}
+                <Link
+                  className="inline-block py-1 font-medium text-heading underline decoration-heading/40 underline-offset-4 transition-colors hover:text-ink"
+                  to="/eliminar-cuenta"
+                >
+                  Enviá la solicitud acá
+                </Link>
+                .
               </p>
             </footer>
           </article>

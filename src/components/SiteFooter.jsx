@@ -5,6 +5,7 @@ import { site } from '../content/site.js'
 const marqueeItems = [
   'Términos y Condiciones',
   'Política de Privacidad',
+  'Eliminación de cuenta',
   'Trip Journal Panamá',
   'Documentación oficial',
 ]
@@ -63,6 +64,14 @@ export default function SiteFooter() {
                   to="/privacidad"
                 >
                   Política de Privacidad
+                </Link>
+              </li>
+              <li>
+                <Link
+                  className="inline-flex min-h-9 items-center text-primary transition-colors hover:text-on-dark"
+                  to="/eliminar-cuenta"
+                >
+                  Eliminar cuenta
                 </Link>
               </li>
               <li>

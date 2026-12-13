@@ -5,10 +5,14 @@ export const site = {
 
   // Datos pendientes de confirmación por el equipo del proyecto.
   legalEntity: '[[POR DEFINIR]]',
-  // TODO: confirmar si el correo correcto es tripjournalpanama@gmail.com
-  contactEmail: 'tripjouranlpanama@gmail.com',
+  contactEmail: 'tripjournalpanama@gmail.com',
   country: 'Panamá',
   minAge: 18,
+
+  // URL pública del formulario de Google para solicitudes de eliminación de
+  // cuenta (requisito de Google Play). Si queda vacía, la página ofrece enviar
+  // la solicitud por correo a `contactEmail`.
+  accountDeletionFormUrl: '',
 
   // Debe coincidir con el campo termsVersion que guarda la app en Firestore.
   termsVersion: '2026-05',

@@ -1,5 +1,6 @@
 import { createBrowserRouter } from 'react-router-dom'
 import RootLayout from '../layouts/RootLayout.jsx'
+import DeleteAccountPage from '../pages/DeleteAccountPage.jsx'
 import HomePage from '../pages/HomePage.jsx'
 import NotFoundPage from '../pages/NotFoundPage.jsx'
 import PrivacyPage from '../pages/PrivacyPage.jsx'
@@ -19,6 +20,7 @@ export const router = createBrowserRouter(
         { index: true, element: <HomePage /> },
         { path: 'terminos', element: <TermsPage /> },
         { path: 'privacidad', element: <PrivacyPage /> },
+        { path: 'eliminar-cuenta', element: <DeleteAccountPage /> },
         { path: '*', element: <NotFoundPage /> },
       ],
     },

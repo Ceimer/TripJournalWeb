@@ -206,7 +206,39 @@ export default function HomePage() {
         )}
       </Container>
 
-      <section className="border-y border-line bg-surface/60">
+      <section className="border-y border-line bg-dark text-on-dark">
+        <Container>
+          <div className="grid items-center gap-6 py-10 sm:grid-cols-[minmax(0,1fr)_auto] sm:py-12">
+            <div>
+              <p className="font-ui text-[10px] font-bold uppercase tracking-[0.3em] text-accent">
+                03 // Baja de cuenta
+              </p>
+              <h2 className="mt-2 font-display text-3xl uppercase leading-none sm:text-4xl">
+                ¿Querés eliminar tu cuenta?
+              </h2>
+              <p className="mt-3 max-w-xl text-sm leading-6 text-on-dark/70">
+                Mandá la solicitud y te confirmamos por correo cuando esté procesada. También
+                explicamos qué datos se eliminan y qué puede conservarse.
+              </p>
+            </div>
+
+            <div className="flex flex-col items-start gap-2">
+              <ButtonLink to="/eliminar-cuenta">
+                Solicitar eliminación
+                <span aria-hidden="true">↗</span>
+              </ButtonLink>
+              <Link
+                to="/terminos#politica-de-eliminacion-de-cuentas-y-datos"
+                className="inline-flex min-h-10 items-center font-ui text-[11px] font-bold uppercase tracking-[0.2em] text-on-dark/70 underline decoration-on-dark/30 underline-offset-4 transition-colors hover:text-on-dark"
+              >
+                Leer la política de eliminación
+              </Link>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <section className="border-b border-line bg-surface/60">
         <Container>
           <div className="grid divide-y divide-line sm:grid-cols-3 sm:divide-x sm:divide-y-0">
             {features.map((feature, index) => (
